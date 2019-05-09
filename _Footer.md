@@ -13,7 +13,7 @@ This website was approved and will be implemented next year if everything goes a
 It was tested carefully with small number of users/requests. Therefore, bugs are expected with large number of users/requests .
 
 
-## 1.0.1:  Switching Protocols
+## Version 1.0.1:  Switching Protocols
 
 > b1a2c0711a27e526e5751c00505a99acec8cef67
 
