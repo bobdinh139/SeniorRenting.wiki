@@ -23,7 +23,29 @@ Change "report issues" to "top" @ real-time bid
 
 Add subject to mailto (for reporting bugs) 
 
-## 1.0.2: Processing
+## Version 1.0.2: Processing
+
+> c8cca34c5abf8fdc9d4beec04141dc5bcf337466
+
+Fix UI/UX on smaller screen size (phone)
+
++ Change navigation bar behavior +  look
+
++ Move "Top button" to the right  
+
++ Make line separate to appear + add animation
+
++ Add space between 0 and slide-show
+
+## Version 1.0.3: Early Hints
+
+> 16aeb63c0002e6c32f7ddb396871b54d064f0da8
+
+Fix glitching-box issue on smaller screen size: iPhone 5s/SE; Android with smaller screen size (i don't care about android)
+
+Change the background color of the blind-bidding from #203a43, #2c5364 to #f7797d, #c6ffdd 
+
+Make the timer text in blind-bidding bold + add shadow #000000
 
 > c8cca34c5abf8fdc9d4beec04141dc5bcf337466
 
