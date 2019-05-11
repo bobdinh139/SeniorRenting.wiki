@@ -22,3 +22,17 @@ Fix bug where user can click everywhere near the Credit which triggers them to g
 Change "report issues" to "top" @ real-time bid 
 
 Add subject to mailto (for reporting bugs) 
+
+## 1.0.2: Processing
+
+> c8cca34c5abf8fdc9d4beec04141dc5bcf337466
+
+Fix UI/UX on smaller screen size (phone)
+
++ Change navigation bar behavior +  look
+
++ Move "Top button" to the right  
+
++ Make line separate to appear + add animation
+
++ Add space between 0 and slide-show
