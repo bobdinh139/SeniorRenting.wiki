@@ -46,3 +46,13 @@ Fix glitching-box issue on smaller screen size: iPhone 5s/SE; Android with small
 Change the background color of the blind-bidding from #203a43, #2c5364 to #f7797d, #c6ffdd 
 
 Make the timer text in blind-bidding bold + add shadow #000000
+
+## Version 1.0.3~1: Checkpoint
+
+> 5871b576422aa2799454903125dce55407ba6c3e
+
+> 15e6f0e1a2285688ee3aea09daaba5d00244d868
+
+Make real-time bidding even more real-time
+
+User does not need to refresh to see new bid as it will refresh automatically every 1 sec
