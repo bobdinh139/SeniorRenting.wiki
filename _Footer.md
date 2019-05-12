@@ -6,7 +6,7 @@ Initial release with beautiful UI -- _dynamic UI_
 
 **About this release**
 
-After ~a month of developing, it is officially out of beta! And we can't wait to share this with you!
+After ~a month of developing, it is officially out of beta! And we can't wait for you to try it yourself!
 
 This website was approved and will be implemented next year if everything goes as expected!
 
