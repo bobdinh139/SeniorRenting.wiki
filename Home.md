@@ -2,7 +2,13 @@ Welcome to the SeniorRenting wiki! The sidebar is where you use to find useful i
 
 **Content**
 
+<hr>
+
 ### [Future project](https://github.com/bobdinh139/SeniorRenting/wiki/Future-project) :heart_eyes:
+
+:point_up: :point_up: [is being developed here](https://github.com/bobdinh139/PROMposal)
+
+<hr>
 
 [Roadmap](https://github.com/bobdinh139/SeniorRenting/wiki/Roadmap)
 
