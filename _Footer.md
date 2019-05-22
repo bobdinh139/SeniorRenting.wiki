@@ -13,7 +13,7 @@ This website was approved and will be implemented next year if everything goes a
 It was tested carefully with small number of users/requests. Therefore, bugs are expected with large number of users/requests .
 
 
-## Version 1.0.1:  Switching Protocols
+### Version 1.0.1:  Switching Protocols
 
 > b1a2c0711a27e526e5751c00505a99acec8cef67
 
@@ -23,7 +23,7 @@ Change "report issues" to "top" @ real-time bid
 
 Add subject to mailto (for reporting bugs) 
 
-## Version 1.0.2: Processing
+### Version 1.0.2: Processing
 
 > c8cca34c5abf8fdc9d4beec04141dc5bcf337466
 
@@ -37,7 +37,7 @@ Fix UI/UX on smaller screen size (phone)
 
 + Add space between 0 and slide-show
 
-## Version 1.0.3: Early Hints
+### Version 1.0.3: Early Hints
 
 > 16aeb63c0002e6c32f7ddb396871b54d064f0da8
 
@@ -47,7 +47,7 @@ Change the background color of the blind-bidding from #203a43, #2c5364 to #f7797
 
 Make the timer text in blind-bidding bold + add shadow #000000
 
-## Version 1.0.3~1: Checkpoint
+### Version 1.0.3~1: Checkpoint
 
 > 5871b576422aa2799454903125dce55407ba6c3e
 
@@ -56,3 +56,14 @@ Make the timer text in blind-bidding bold + add shadow #000000
 Make real-time bidding even more real-time
 
 User does not need to refresh to see new bid as it will refresh automatically every 1 sec
+
+## Version 2.0.0: OK
+
+As there is no new activities for ~ 1 month, I will be launching the first public testing on west server soon.
+
+This release contains:
+
+ + No new changes
+ + readme improvement 
++ add contribution guidelines and issue template
++ remove "my personal touch"
