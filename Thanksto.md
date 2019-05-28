@@ -13,5 +13,3 @@
 + Background: [UIGradients](https://uigradients.com/#Terminal)
 
 + Slide-show: [Jssor](https://www.jssor.com/)
-
-+ Some functions: [W3schools](https://www.w3schools.com/)
