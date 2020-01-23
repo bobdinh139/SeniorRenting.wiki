@@ -1,6 +1,6 @@
 # Probably a website for prom.
 
-:sunglasses: [Is is being built here!](https://github.com/bobdinh139/PROMposal) :heart_eyes:
+:sunglasses: [It is being built here!](https://github.com/bobdinh139/PROMposal) :heart_eyes:
 
 ## Benefits:
 
