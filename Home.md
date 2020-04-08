@@ -1,5 +1,11 @@
 Welcome to the SeniorRenting wiki! The sidebar is where you use to find useful information
 
+**Creator Notes:**
+
+Due to coronavirus, this website will not be used for 2019-2020 school year :( 
+
+I really don't know if this will be used in the future or not because this year is my senior year, but prom and all that stuff got cancelled :sob:  
+
 **Content**
 
 [F.A.Q](https://github.com/bobdinh139/SeniorRenting/wiki/FAQ)
